@@ -1,0 +1,13 @@
+#Model
+cvt_13/*.pth
+cvt_13_PCA_AFter_Cvt/*.pth
+cvt_13_PCA_Before_cvt/.pth
+resnet_50/*.pth
+vgg_16/*.pth
+model/*pth ,*.oonx
+*.pth
+*.oonx
+
+#Dataset
+data/*
+!data/.gitkeep
